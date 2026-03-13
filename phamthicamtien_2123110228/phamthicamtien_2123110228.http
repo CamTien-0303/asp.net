@@ -1,0 +1,6 @@
+@phamthicamtien_2123110228_HostAddress = http://localhost:5221
+
+GET {{phamthicamtien_2123110228_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
